@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SITTA – Sistem Distribusi Bahan Ajar UT</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="app">
+  <!-- Masthead -->
+  <header class="masthead">
+    <a href="index.html" class="masthead-brand">SITTA <span>UT</span></a>
+    <nav>
+      <a href="stok.html">📦 Stok</a>
+      <a href="tracking.html">🚚 Tracking</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main class="home-hero">
+    <div class="home-logo">SITTA <span>UT</span></div>
+    <p class="home-sub">
+      Sistem Informasi Terpadu Distribusi Bahan Ajar<br />
+      Universitas Terbuka — Tugas Praktik 3 Vue.js
+    </p>
+
+    <div class="home-nav">
+      <a href="stok.html">
+        <span class="nav-icon">📦</span>
+        <span class="nav-label">Stok Bahan Ajar</span>
+        <span class="nav-desc">Kelola & pantau stok modul</span>
+      </a>
+      <a href="tracking.html">
+        <span class="nav-icon">🚚</span>
+        <span class="nav-label">Tracking DO</span>
+        <span class="nav-desc">Lacak pengiriman bahan ajar</span>
+      </a>
+    </div>
+
+    <p style="margin-top:3rem;font-size:.75rem;color:#5a5248;">
+      Vue.js · Vanilla · No build step · Data dummy dari <code style="color:#e8b4a0;">dataBahanAjar.js</code>
+    </p>
+  </main>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script>
+Vue.createApp({}).mount('#app');
+</script>
+</body>
+</html>
